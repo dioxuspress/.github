@@ -17,6 +17,8 @@
   &nbsp;·&nbsp;
   <a href="https://dioxuspress.dev"><strong>DioxusPress Docs</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://dxcraft.dev"><strong>DxCraft Pro Kit</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://rustineverything.app"><strong>Rust in Everything</strong></a>
   &nbsp;·&nbsp;
   <a href="https://crates.io/crates/dioxus-shadcn"><strong>crates.io</strong></a>
@@ -38,12 +40,13 @@
 
 ## Core Stack
 
-Our primary maintained libraries and framework:
+Our primary maintained libraries, fullstack framework, and zero-fork commercial UI kit:
 
-| Repository | Layer | Highlights | Live / Package |
+| Repository / Product | Layer | Highlights | Live / Package |
 | :--- | :--- | :--- | :--- |
-| [**`dioxus-ui`**](https://github.com/dioxuspress/dioxus-ui) | **Foundation** · UI Component Library | **100** shadcn/ui-style components for Dioxus 0.7 — headless accessible primitives (`dioxus-shadcn-primitives`), Tailwind CSS v4 styling (`dioxus-shadcn`), and `dxui` source-copy CLI. Works in any Dioxus 0.7 project. | [ui.dioxuspress.dev](https://ui.dioxuspress.dev) · [crates.io](https://crates.io/crates/dioxus-shadcn) |
-| [**`dioxuspress`**](https://github.com/dioxuspress/dioxuspress) | **Framework** · Built on `dioxus-ui` | Pure-Rust fullstack documentation, blog &amp; community engine on Dioxus 0.7, Axum &amp; Tantivy. Run as a zero-database `basic` tier single container, or enable OAuth2, forums, annotations &amp; courses. | [dioxuspress.dev](https://dioxuspress.dev) · [rustineverything.app](https://rustineverything.app) |
+| [**`dioxus-ui`**](https://github.com/dioxuspress/dioxus-ui) | **Foundation** · MIT UI Library | **100** shadcn/ui-style components for Dioxus 0.7 — headless accessible primitives (`dioxus-shadcn-primitives`), Tailwind CSS v4 styling (`dioxus-shadcn`), and `dxui` source-copy CLI. Works in any Dioxus 0.7 project. | [ui.dioxuspress.dev](https://ui.dioxuspress.dev) · [crates.io](https://crates.io/crates/dioxus-shadcn) |
+| [**`dioxuspress`**](https://github.com/dioxuspress/dioxuspress) | **Framework** · MIT Fullstack Engine | Pure-Rust fullstack documentation, blog, podcast &amp; community engine on Dioxus 0.7, Axum &amp; Tantivy. Run as a zero-database `basic` tier single container, or enable OAuth2/Email OTP, forums, annotations &amp; courses. Powers [Rust in Everything](https://rustineverything.app) (87 verified AI model architectures, 38 Rust crate source deep-dives, 12 open courses, 15 curated paper showcases &amp; podcasts). | [dioxuspress.dev](https://dioxuspress.dev) · [rustineverything.app](https://rustineverything.app) |
+| [**`DxCraft`**](https://dxcraft.dev) | **Commercial Kit** · Zero-Fork over `dioxus-shadcn` | Arc/Linear-grade OKLCH hairline skin, CSS `linear()` springs, 10 AI/Ops components, 8 SaaS blocks, **5 Web WASM + Native Desktop flagship screens**, Fullstack SSR &amp; Desktop starters, plus free read-only Streamable HTTP MCP (`/api/mcp`) — **0 diffs** against crates.io `dioxus-shadcn 0.11.0`. | [dxcraft.dev](https://dxcraft.dev) · [llms.txt](https://dxcraft.dev/llms.txt) |
 
 ### Quick Start (`dioxus-ui`)
 
@@ -64,6 +67,7 @@ The following repositories are **independent pure-Rust open-source case studies*
 
 | Repository | Domain | Highlights | Live / Case Study |
 | :--- | :--- | :--- | :--- |
+| [**`rie-rl`**](https://github.com/dioxuspress/rie-rl) | Pure-Rust RL &amp; Hybrid Bridges | 13-crate Burn `0.22.1` + CubeCL `0.11` RL workspace (`v0.1`→`v1.0` DQN/PPO/SAC/AlphaZero/DreamerV3/GRPO/DAPO/Agentic RL, PyTorch parity `<= 1e-5`), plus an `88.6k items/s` Rust RLVR Verifier server (`verl`/`TRL`) and a PyTorch `.safetensors` → `#![no_std]`/`wasm32` edge policy compiler. | [Interactive RL Atlas](https://rustineverything.app/ai/rl?lang=en) · [Case Study](https://rustineverything.app/case/rie-rl) · [Course](https://rustineverything.app/course/rust-rl-burn) |
 | [**`dioxus-trace-viewer`**](https://github.com/dioxuspress/dioxus-trace-viewer) | Observability (WASM + Desktop) | Zero-backend Rust `tracing` JSONL &amp; training benchmark waterfall profiler with P50/P95/P99 histograms and anomaly triage. | [Live Profiler](https://dioxuspress.github.io/dioxus-trace-viewer/) · [Case Study](https://rustineverything.app/case/dioxus-trace-viewer) |
 | [**`rust-tensor-lens`**](https://github.com/dioxuspress/rust-tensor-lens) | Interactive LLM Lab (WASM) | 100% client-side Rust/WASM lab for RoPE/YaRN extrapolation, INT8/INT4/NF4/1.58-bit quantization, Byte-Level BPE stepping &amp; LLM VRAM budgeting. | [Live Lab](https://dioxuspress.github.io/rust-tensor-lens/) · [Case Study](https://rustineverything.app/case/rust-tensor-lens) |
 | [**`rie-grep`**](https://github.com/dioxuspress/rie-grep) | Local AI CLI | Single-binary offline hybrid code search engine: Tantivy 0.27 BM25 + Candle 0.11 (CPU / Apple Metal) dense vectors + RRF fusion, with JSON output for AI Agents &amp; MCP. | [Case Study](https://rustineverything.app/case/rie-grep) |
