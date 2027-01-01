@@ -4,7 +4,7 @@ contact_links:
     url: https://dioxuspress.dev
     about: Official documentation and guides for DioxusPress
   - name: dioxus-shadcn Component Showcase
-    url: https://ui.dioxuspress.dev
+    url: https://dxui.dev
     about: Live interactive showcase for all 100 Dioxus 0.7 components
   - name: Rust in Everything
     url: https://rustineverything.app
