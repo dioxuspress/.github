@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 780" width="1280" height="780" role="img" aria-labelledby="svg-title svg-desc" xml:space="preserve">
   <title id="svg-title">DioxusPress &amp; dioxus-ui Core Architecture Dioxus 0.7 基础组件库与全栈文档框架架构图</title>
-  <desc id="svg-desc">Rust DioxusPress 与 dioxus-ui 核心架构图：自上而下涵盖 dioxuspress.dev、rustineverything.app 与 ui.dioxuspress.dev 站点，dioxuspress 全栈框架（Axum SSR、MDX/社区模块、Tantivy 与可选 SeaORM），dioxus-ui 基础组件库（dioxus-shadcn 100 组件、无头原语 primitives、tokens 与 dxui CLI），以及 WebAssembly 水合与单二进制容器部署目标。</desc>
+  <desc id="svg-desc">Rust DioxusPress 与 dioxus-ui 核心架构图：自上而下涵盖 dioxuspress.dev、rustineverything.app 与 dxui.dev 站点，dioxuspress 全栈框架（Axum SSR、MDX/社区模块、Tantivy 与可选 SeaORM），dioxus-ui 基础组件库（dioxus-shadcn 100 组件、无头原语 primitives、tokens 与 dxui CLI），以及 WebAssembly 水合与单二进制容器部署目标。</desc>
   <defs>
     <style><![CDATA[
       @keyframes archFlow {
@@ -83,7 +83,7 @@
     <text x="704.9" y="149.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#F8FAFC"><tspan font-family='ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'>rustineverything.app</tspan></text>
     <text x="704.9" y="167.2" text-anchor="middle" font-size="11.5" font-weight="400" fill="#CBD5E1"><tspan font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif'>Fullstack Docs, Courses &amp; Community</tspan></text>
     <rect id="box-ui_showcase" x="906.1" y="128.0" width="301.9" height="50.0" rx="8" fill="#11203B" stroke="#0284C7" stroke-width="1.35" stroke-dasharray="5 3"/>
-    <text x="1057.0" y="148.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#E2E8F0"><tspan font-family='ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'>ui.dioxuspress.dev</tspan></text>
+    <text x="1057.0" y="148.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#E2E8F0"><tspan font-family='ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'>dxui.dev</tspan></text>
     <text x="1057.0" y="166.2" text-anchor="middle" font-size="11.5" font-weight="400" fill="#94A3B8"><tspan font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif'>100-Component Live Showcase</tspan></text>
     <rect id="box-app_ssr" x="202.0" y="287.0" width="312.8" height="50.0" rx="8" fill="#261E54" stroke="#A78BFA" stroke-width="1.85" filter="url(#card-shadow)"/>
     <rect x="202.0" y="287.0" width="312.8" height="3.5" fill="#A78BFA" clip-path="url(#clip-app_ssr)"/>
